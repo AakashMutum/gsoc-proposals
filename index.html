@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accepted GSoC proposals</title>
+<meta name="description" content="Search accepted Google Summer of Code proposals by organisation, year and skill. Every result links to the proposal where it was published.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Accepted GSoC proposals</h1>
+    <p id="intro">Search proposals that got into Google Summer of Code by organisation, year and skill.</p>
+    <form id="filters" role="search">
+      <label class="q">Search
+        <input id="q" type="search" placeholder="Title, person, organisation or skill" autocomplete="off">
+      </label>
+      <label>Organisation <select id="org"></select></label>
+      <label>Skill <select id="skill"></select></label>
+    </form>
+    <div id="years" role="group" aria-label="Year"></div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="bar">
+    <p id="count" role="status">Loading proposals</p>
+    <button id="clear" type="button" hidden>Clear filters</button>
+  </div>
+  <ol id="list"></ol>
+  <button id="more" type="button" hidden>Show more</button>
+  <noscript>This page needs JavaScript. The full list is in <a href="data/proposals.json">proposals.json</a>.</noscript>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Each proposal belongs to the person who wrote it. This site links to where it was published and keeps no copies. If yours is here and you want it removed, <a href="https://github.com/AakashMutum/gsoc-proposals/issues">open an issue</a>.</p>
+    <p>"On Google's list" means the project and contributor match the public GSoC archive. The rest are listed as accepted by the archive they come from. Skills are picked from the words used in each proposal, so some will be off.</p>
+    <p>Not affiliated with Google. <a href="https://github.com/AakashMutum/gsoc-proposals">Source on GitHub</a></p>
+  </div>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
